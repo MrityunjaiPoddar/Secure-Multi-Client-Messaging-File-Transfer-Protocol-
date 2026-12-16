@@ -1,0 +1,389 @@
+{
+  "metadata": {
+    "assignment": "Computer Networks Assignment 2",
+    "server": "127.0.0.1:5000",
+    "tls_minimum_version": "TLSv1.2",
+    "file_sizes_bytes": {
+      "100KB": 102400,
+      "1MB": 1048576,
+      "10MB": 10485760
+    },
+    "concurrent_download_clients": 10,
+    "timings_note": "Test 3 ciphertext throughput uses total received ciphertext bytes divided by wall-clock time for all concurrent workers. Encryption and fixture preparation are excluded. End-to-end time includes download request, ciphertext receipt, digest verification, decryption, and plaintext integrity verification."
+  },
+  "test1_private_message_rtt": {
+    "average_ms": 1.729759993031621,
+    "runs_ms": [
+      1.9401998724788427,
+      1.9509000703692436,
+      1.5545999631285667,
+      1.8863000441342592,
+      1.8684999085962772,
+      1.7601000145077705,
+      1.7498999368399382,
+      1.430699834600091,
+      1.3565002009272575,
+      1.799900084733963
+    ],
+    "messages_decrypted": 10,
+    "e2e_decryption_success": true
+  },
+  "test2_broadcast_five_clients": {
+    "client_delivery_times_ms": [
+      2430.2334000822157,
+      2430.4587999358773,
+      2421.8214999418706,
+      2422.1888999454677,
+      2422.0354000572115
+    ],
+    "average_delivery_ms": 2425.3475999925286,
+    "all_client_completion_ms": 2430.4587999358773,
+    "sender_acknowledgement_ms": 2430.319600040093,
+    "clients_decrypted": 5,
+    "e2e_decryption_success": true
+  },
+  "test3_secure_downloads": {
+    "100KB": {
+      "label": "100KB",
+      "original_file_size_bytes_per_client": 102400,
+      "clients": 10,
+      "total_ciphertext_bytes": 1031420,
+      "total_original_bytes": 1024000,
+      "wall_clock_completion_seconds": 5.0777199999429286,
+      "aggregate_ciphertext_throughput_mbps": 1.625012801039195,
+      "aggregate_plaintext_throughput_mbps": 1.6133225148476233,
+      "all_ciphertext_digests_verified": true,
+      "all_plaintext_integrity_checks_passed": true,
+      "client_results": [
+        {
+          "username": "perf01",
+          "original_bytes": 102400,
+          "ciphertext_bytes": 103142,
+          "transfer_seconds": 1.3589399000629783,
+          "end_to_end_seconds": 4.4815877000801265,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf01\\downloaded\\performance_100KB.bin"
+        },
+        {
+          "username": "perf02",
+          "original_bytes": 102400,
+          "ciphertext_bytes": 103142,
+          "transfer_seconds": 0.0028611000161617994,
+          "end_to_end_seconds": 0.051129900151863694,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf02\\downloaded\\performance_100KB.bin"
+        },
+        {
+          "username": "perf03",
+          "original_bytes": 102400,
+          "ciphertext_bytes": 103142,
+          "transfer_seconds": 0.0021556001156568527,
+          "end_to_end_seconds": 1.8170174001716077,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf03\\downloaded\\performance_100KB.bin"
+        },
+        {
+          "username": "perf04",
+          "original_bytes": 102400,
+          "ciphertext_bytes": 103142,
+          "transfer_seconds": 0.005871200002729893,
+          "end_to_end_seconds": 0.5004420001059771,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf04\\downloaded\\performance_100KB.bin"
+        },
+        {
+          "username": "perf05",
+          "original_bytes": 102400,
+          "ciphertext_bytes": 103142,
+          "transfer_seconds": 0.005422600079327822,
+          "end_to_end_seconds": 0.48822110006585717,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf05\\downloaded\\performance_100KB.bin"
+        },
+        {
+          "username": "perf06",
+          "original_bytes": 102400,
+          "ciphertext_bytes": 103142,
+          "transfer_seconds": 0.005031700013205409,
+          "end_to_end_seconds": 0.49898899998515844,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf06\\downloaded\\performance_100KB.bin"
+        },
+        {
+          "username": "perf07",
+          "original_bytes": 102400,
+          "ciphertext_bytes": 103142,
+          "transfer_seconds": 1.3663562000729144,
+          "end_to_end_seconds": 2.2660423000343144,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf07\\downloaded\\performance_100KB.bin"
+        },
+        {
+          "username": "perf08",
+          "original_bytes": 102400,
+          "ciphertext_bytes": 103142,
+          "transfer_seconds": 0.456580099882558,
+          "end_to_end_seconds": 2.296567900106311,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf08\\downloaded\\performance_100KB.bin"
+        },
+        {
+          "username": "perf09",
+          "original_bytes": 102400,
+          "ciphertext_bytes": 103142,
+          "transfer_seconds": 0.4591177999973297,
+          "end_to_end_seconds": 2.282535000005737,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf09\\downloaded\\performance_100KB.bin"
+        },
+        {
+          "username": "perf10",
+          "original_bytes": 102400,
+          "ciphertext_bytes": 103142,
+          "transfer_seconds": 0.00788260018453002,
+          "end_to_end_seconds": 0.49625799991190434,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf10\\downloaded\\performance_100KB.bin"
+        }
+      ]
+    },
+    "1MB": {
+      "label": "1MB",
+      "original_file_size_bytes_per_client": 1048576,
+      "clients": 10,
+      "total_ciphertext_bytes": 10493190,
+      "total_original_bytes": 10485760,
+      "wall_clock_completion_seconds": 4.88984869979322,
+      "aggregate_ciphertext_throughput_mbps": 17.16730417518846,
+      "aggregate_plaintext_throughput_mbps": 17.155148379856282,
+      "all_ciphertext_digests_verified": true,
+      "all_plaintext_integrity_checks_passed": true,
+      "client_results": [
+        {
+          "username": "perf01",
+          "original_bytes": 1048576,
+          "ciphertext_bytes": 1049319,
+          "transfer_seconds": 0.5525907000992447,
+          "end_to_end_seconds": 1.0867059000302106,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf01\\downloaded\\performance_1MB.bin"
+        },
+        {
+          "username": "perf02",
+          "original_bytes": 1048576,
+          "ciphertext_bytes": 1049319,
+          "transfer_seconds": 0.5541073998901993,
+          "end_to_end_seconds": 1.0708309998735785,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf02\\downloaded\\performance_1MB.bin"
+        },
+        {
+          "username": "perf03",
+          "original_bytes": 1048576,
+          "ciphertext_bytes": 1049319,
+          "transfer_seconds": 1.500927799846977,
+          "end_to_end_seconds": 4.319505500141531,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf03\\downloaded\\performance_1MB.bin"
+        },
+        {
+          "username": "perf04",
+          "original_bytes": 1048576,
+          "ciphertext_bytes": 1049319,
+          "transfer_seconds": 1.0394687000662088,
+          "end_to_end_seconds": 3.9356974998954684,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf04\\downloaded\\performance_1MB.bin"
+        },
+        {
+          "username": "perf05",
+          "original_bytes": 1048576,
+          "ciphertext_bytes": 1049319,
+          "transfer_seconds": 1.03253240021877,
+          "end_to_end_seconds": 1.5671339000109583,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf05\\downloaded\\performance_1MB.bin"
+        },
+        {
+          "username": "perf06",
+          "original_bytes": 1048576,
+          "ciphertext_bytes": 1049319,
+          "transfer_seconds": 0.06161369988694787,
+          "end_to_end_seconds": 0.13171459990553558,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf06\\downloaded\\performance_1MB.bin"
+        },
+        {
+          "username": "perf07",
+          "original_bytes": 1048576,
+          "ciphertext_bytes": 1049319,
+          "transfer_seconds": 1.477299900026992,
+          "end_to_end_seconds": 2.0102635000366718,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf07\\downloaded\\performance_1MB.bin"
+        },
+        {
+          "username": "perf08",
+          "original_bytes": 1048576,
+          "ciphertext_bytes": 1049319,
+          "transfer_seconds": 0.04828280000947416,
+          "end_to_end_seconds": 0.669181999983266,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf08\\downloaded\\performance_1MB.bin"
+        },
+        {
+          "username": "perf09",
+          "original_bytes": 1048576,
+          "ciphertext_bytes": 1049319,
+          "transfer_seconds": 1.0223763000685722,
+          "end_to_end_seconds": 1.573547599837184,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf09\\downloaded\\performance_1MB.bin"
+        },
+        {
+          "username": "perf10",
+          "original_bytes": 1048576,
+          "ciphertext_bytes": 1049319,
+          "transfer_seconds": 0.5574860000051558,
+          "end_to_end_seconds": 1.1005814999807626,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf10\\downloaded\\performance_1MB.bin"
+        }
+      ]
+    },
+    "10MB": {
+      "label": "10MB",
+      "original_file_size_bytes_per_client": 10485760,
+      "clients": 10,
+      "total_ciphertext_bytes": 104865040,
+      "total_original_bytes": 104857600,
+      "wall_clock_completion_seconds": 6.493539300048724,
+      "aggregate_ciphertext_throughput_mbps": 129.19307656976915,
+      "aggregate_plaintext_throughput_mbps": 129.18391053607786,
+      "all_ciphertext_digests_verified": true,
+      "all_plaintext_integrity_checks_passed": true,
+      "client_results": [
+        {
+          "username": "perf01",
+          "original_bytes": 10485760,
+          "ciphertext_bytes": 10486504,
+          "transfer_seconds": 3.976887500146404,
+          "end_to_end_seconds": 5.764384499983862,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf01\\downloaded\\performance_10MB.bin"
+        },
+        {
+          "username": "perf02",
+          "original_bytes": 10485760,
+          "ciphertext_bytes": 10486504,
+          "transfer_seconds": 0.8735821999143809,
+          "end_to_end_seconds": 1.5805695001035929,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf02\\downloaded\\performance_10MB.bin"
+        },
+        {
+          "username": "perf03",
+          "original_bytes": 10485760,
+          "ciphertext_bytes": 10486504,
+          "transfer_seconds": 0.9194878998678178,
+          "end_to_end_seconds": 1.1802299001719803,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf03\\downloaded\\performance_10MB.bin"
+        },
+        {
+          "username": "perf04",
+          "original_bytes": 10485760,
+          "ciphertext_bytes": 10486504,
+          "transfer_seconds": 0.9537416999228299,
+          "end_to_end_seconds": 1.1956455998588353,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf04\\downloaded\\performance_10MB.bin"
+        },
+        {
+          "username": "perf05",
+          "original_bytes": 10485760,
+          "ciphertext_bytes": 10486504,
+          "transfer_seconds": 0.9924364001490176,
+          "end_to_end_seconds": 1.3806221999693662,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf05\\downloaded\\performance_10MB.bin"
+        },
+        {
+          "username": "perf06",
+          "original_bytes": 10485760,
+          "ciphertext_bytes": 10486504,
+          "transfer_seconds": 0.9772028001025319,
+          "end_to_end_seconds": 1.1980692001525313,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf06\\downloaded\\performance_10MB.bin"
+        },
+        {
+          "username": "perf07",
+          "original_bytes": 10485760,
+          "ciphertext_bytes": 10486504,
+          "transfer_seconds": 0.9594163000583649,
+          "end_to_end_seconds": 1.2067743001971394,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf07\\downloaded\\performance_10MB.bin"
+        },
+        {
+          "username": "perf08",
+          "original_bytes": 10485760,
+          "ciphertext_bytes": 10486504,
+          "transfer_seconds": 2.667287099873647,
+          "end_to_end_seconds": 3.4046612998936325,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf08\\downloaded\\performance_10MB.bin"
+        },
+        {
+          "username": "perf09",
+          "original_bytes": 10485760,
+          "ciphertext_bytes": 10486504,
+          "transfer_seconds": 1.919497599825263,
+          "end_to_end_seconds": 4.0806475998833776,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf09\\downloaded\\performance_10MB.bin"
+        },
+        {
+          "username": "perf10",
+          "original_bytes": 10485760,
+          "ciphertext_bytes": 10486504,
+          "transfer_seconds": 3.4615430999547243,
+          "end_to_end_seconds": 4.109042400028557,
+          "ciphertext_sha256_verified": true,
+          "plaintext_sha256_and_aead_verified": true,
+          "saved_path": "C:\\Users\\Mrityunjai Poddar\\Desktop\\2024358_A2\\client_storage\\perf10\\downloaded\\performance_10MB.bin"
+        }
+      ]
+    }
+  }
+}
